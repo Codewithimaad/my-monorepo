@@ -1,0 +1,21 @@
+{
+  "name": "landing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "@your-namespace/ui": "*"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.1.12",
+    "postcss": "^8.5.6",
+    "autoprefixer": "^10.4.21"
+  }
+}

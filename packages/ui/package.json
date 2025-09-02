@@ -1,0 +1,12 @@
+{
+  "name": "@your-namespace/ui",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./GlassButton": "./src/GlassButton.jsx"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  }
+}
